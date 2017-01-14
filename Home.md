@@ -31,7 +31,7 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 | Componente | Descripción |
 |------------|--------------|
-| [[|width=300px]] | **Resistencia de 2K**, 1/4W, pasante |
+| [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-component-01.png|width=300px]] | **Resistencia de 2K**, 1/4W, pasante |
 | [[|width=300px]] | **Pulsador pequeño**, pasante
 | [[|width=300px]] | **Conector acodado de 3 pines**. Paso 2.54mm. Pasante
 
