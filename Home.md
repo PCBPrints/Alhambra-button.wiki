@@ -73,3 +73,6 @@ Si observamos la **placa** impresa por la **parte inferior**, vemos la **canalet
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-03.jpg|width=500px]]
 
+Introducimos la **chicheta** por los **taladros de la parte superior** y presionamos ligeramente hasta que atraviese la capa de plástico y aparezca por la **parte inferior**
+
+
