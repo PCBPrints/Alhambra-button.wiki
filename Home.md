@@ -49,5 +49,19 @@ Lo sintetizamos y descargamos en la Icezum Alhambra. El funcionamiento se muestr
 
 [![Click to see the youtube video](http://img.youtube.com/vi/XUYlTJW52HY/0.jpg)](https://www.youtube.com/watch?v=XUYlTJW52HY)
 
+## Montaje de la Alhambra Button
 
+El montaje es similar al del [PCB Imprimible Hola Mundo](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo#instrucciones-de-montaje), pero con otros componentes
+
+### Paso 1: Materiales necesarios
+
+Conseguir todos los materiales necesarios:
+
+* PCB de la Alhambra-button, impreso en 3D
+* Una chincheta
+* Una resistencia de 2K y 1/4 Watios de potencia
+* Un pulsador pequeño
+* Un conector acodado de 3 pines, de 2.54mm de paso
+
+### Paso 2: Repasar los taladros con la chincheta
 
