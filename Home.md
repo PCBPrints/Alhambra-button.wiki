@@ -67,3 +67,7 @@ Conseguir todos los materiales necesarios:
 
 ### Paso 2: Repasar los taladros con la chincheta
 
+![[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-02.jpg|width=500px]]
+
+Si observamos la **placa** impresa por la **parte inferior**, vemos la **canaleta** pero **no los taladros**. Esto es porque hay una capa muy fina de plástico (0.2mm) necesaria para que la canaleta se imprima bien. Usaremos una **chincheta** para **repasar estos taladros**
+
