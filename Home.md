@@ -75,4 +75,9 @@ Si observamos la **placa** impresa por la **parte inferior**, vemos la **canalet
 
 Introducimos la **chicheta** por los **taladros de la parte superior** y presionamos ligeramente hasta que atraviese la capa de plástico y aparezca por la **parte inferior**
 
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-04.jpg|witdh=500px]]
+
+Repetimos la operación con los **9 taladros** que hay. Todos se deben ver desde la parte inferior
+
+### Paso 3: Insertar el conector de 3 pines
 
