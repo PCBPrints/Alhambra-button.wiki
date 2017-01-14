@@ -55,6 +55,8 @@ El montaje es similar al del [PCB Imprimible Hola Mundo](https://github.com/Obij
 
 ### Paso 1: Materiales necesarios
 
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-01.jpg|width=500px]]
+
 Conseguir todos los materiales necesarios:
 
 * PCB de la Alhambra-button, impreso en 3D
