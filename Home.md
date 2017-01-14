@@ -22,6 +22,18 @@ El PCB está diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.
 
 ![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-04.png)
 
+Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores macho de 3 pines de la Icezum Alhambra:
+* **S**: Señal. Viene del pin de la FPGA
+* **V**: VCC. Alimentación de 5V. Viene a través del switch de on/off de manera que lo usamos para "apagar" el periférico
+* **G**: GND. Masa
+
+## Listado de materiales
+
+| Componente | Descripción |
+|------------|--------------|
+| [[|width=300px]] | **Resistencia de 2Kohm**, 1/4W, pasante |
+| [[|width=300px]] | **Pulsador pequeño**, pasante
+| [[|width=300px]] | **Conector acodado de 3 pines**. Paso 2.54mm. Pasante
 
 
 
