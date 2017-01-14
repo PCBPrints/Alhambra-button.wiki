@@ -39,5 +39,5 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 **Vídeo de Youtube** probando la Alhambra-button:
 
-[![Click to see the youtube video](http://img.youtube.com/vi/XUYlTJW52HY/0.jpg)](https://www.youtube.com/watch?v=XUYlTJW52HY))
+[![Click to see the youtube video](http://img.youtube.com/vi/XUYlTJW52HY/0.jpg)](https://www.youtube.com/watch?v=XUYlTJW52HY)
 
