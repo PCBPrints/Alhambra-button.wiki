@@ -43,4 +43,5 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 Es una prueba "hola mundo" en la que hay 4 leds encendidos, y cuando se deja pulsado el botón, cambia a los otros 4. El circuito está hecho con [Icestudio 0.3](https://github.com/FPGAwars/icestudio). Este es el [fichero fuente](https://github.com/PCBPrints/Alhambra-button/raw/master/test/test1.ice):
 
+![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-05.png)
 
