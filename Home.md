@@ -20,6 +20,8 @@ El PCB está diseñado con la herramienta libre [FreeCAD](http://www.freecadweb.
 
 ## Esquema
 
-![]()
+![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-04.png)
+
+
 
 
