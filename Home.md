@@ -37,7 +37,7 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 ## Probando los botones
 
-Para probar la Alhambra button, la conectamos al pin D13 de la Icezum Alhambra
+Para probar la Alhambra button, la conectamos al **pin D13** de la Icezum Alhambra
 
 ![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-06.png)
 
