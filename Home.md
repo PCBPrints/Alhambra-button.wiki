@@ -37,11 +37,17 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 
 ## Probando los botones
 
-**Vídeo de Youtube** probando la Alhambra-button:
+Para probar la Alhambra button, la conectamos al pin D13 de la Icezum Alhambra
+
+![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-06.png)
+
+Abrimos este [ejemplo de prueba](https://github.com/PCBPrints/Alhambra-button/raw/master/test/test1.ice) con el [Icestudio 0.3](https://github.com/FPGAwars/icestudio).  Es una prueba "hola mundo" en la que hay 4 leds encendidos, y cuando se deja pulsado el botón, cambia a los otros 4
+
+![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-05.png)
+
+Lo sintetizamos y descargamos en la Icezum Alhambra. El funcionamiento se muestra en este **vídeo de Youtube**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/XUYlTJW52HY/0.jpg)](https://www.youtube.com/watch?v=XUYlTJW52HY)
 
-Es una prueba "hola mundo" en la que hay 4 leds encendidos, y cuando se deja pulsado el botón, cambia a los otros 4. El circuito está hecho con [Icestudio 0.3](https://github.com/FPGAwars/icestudio). Este es el [fichero fuente](https://github.com/PCBPrints/Alhambra-button/raw/master/test/test1.ice):
 
-![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-05.png)
 
