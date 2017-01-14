@@ -35,5 +35,7 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 | [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-component-03.png|width=300px]] | **Pulsador pequeño**, pasante
 | [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-component-02.png|width=300px]] | **Conector acodado de 3 pines**. Paso 2.54mm. Pasante
 
+## Probando los botones
+
 
 
