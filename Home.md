@@ -267,6 +267,9 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 * [Icestudio](https://github.com/FPGAwars/icestudio)
 * [Scadboard](https://scadboard.wordpress.com/)
 
+## Créditos
+* Esta placa está basada en la Realizada por **Juan Carlos López**, y [publicada en la lista de CloneWars](https://groups.google.com/d/msg/asrob-uc3m-impresoras-3d/fdBApBcWGpc/wlHWMSMfBwAJ). ¡Muchas gracias!
+
 ## Noticias
 * **15/Enero/2016**: Documentada la Alhambra-button en la wiki
 
