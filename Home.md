@@ -155,6 +155,8 @@ El otro extremo lo soldamos a la pata superior de la resistencia y cortamos el s
 
 Repetimos para la otra pata de la resistencia. Usamos el otro trozo sobrante, lo estañeamos, **lo soldamos** al pin inferior del conector y luego al de la resistencia. Cortamos el sobrante. **¡Ya tenemos todas las soldaduras hechas!**
 
-
 ## Paso 8: ¡Placa lista!
-TODO
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-22.jpg|width=500px]]
+
+¡Ya tenemos la placa Lista para probar! Conectarla a la Icezum Alhambra. Seguir [las instrucciones para probarla]()
