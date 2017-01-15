@@ -171,4 +171,38 @@ TODO
 
 ## Descargas
 
-TODO
+| Fichero       | Descripción |
+| ------------- |-------------|
+| [) | PCB. Fichero fuente en **FreeCAD**  |
+| []() | PCB. Fichero para imprimir. **STL** |
+| []() |  PCB. Fichero en **STEP** |
+| []() | Ejemplo de pruebas1 : Con el botón apretado se encienden los leds 0 a 3. Al soltarse se iluminan del 4 al 7 |
+| []() | Ejemplo de pruebas 2 |
+| []() | Kit Alhambra Button. Fichero SVG |
+| []() | Kit Alhambra Button. Fichero PDF |
+
+## Fotos
+
+| [Album de fotos en Google](https://goo.gl/photos/wBke4mkBRfTL5dat5)   |           |
+|------------|----------|
+| [[|width=300px]]     | [[|width=300px]] | 
+
+## Autor
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+## Licencia
+
+![](https://github.com/FPGAwars/alhambra-led/raw/master/wiki/attribution-share-alike-creative-commons-license.png)
+
+Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Enlaces
+* [Pieza en Youmagine]()
+* [Freecad](http://www.freecadweb.org/)
+* [PCB imprimible "hola mundo"](https://github.com/Obijuan/3D-parts/wiki/PCB-Led-hola-mundo)
+* [Tarjeta Icezum Alhambra](https://github.com/FPGAwars/icezum/wiki)
+* [Icestudio](https://github.com/FPGAwars/icestudio)
+* [Scadboard](https://scadboard.wordpress.com/)
+
+## Noticias
+* **15/Enero/2016**: Documentada la Alhambra-button en la wiki
+
