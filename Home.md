@@ -107,4 +107,8 @@ La introducimos hasta el **fondo**, de manera que su cuerpo quede **totalmente m
 
 ## Paso 5: Soldar la resistencia al conector
 
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-11.jpg|width=500px]]
+
+Empezamos soldado el pin superior de la resistencia. Usamos unos **alicates de punta plana y fina** para hacer que la pata de la resistencia quede lo más pegada a la base de la placa
+
 
