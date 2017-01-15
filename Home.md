@@ -211,9 +211,25 @@ Hacemos el último pliegue
 
 #### Paso 4: Hacer ranura con un cutter
 
+Usamos un cutter para hacer una ranura donde se encunetra la línea de puntos de la plantilla
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-12.jpg|width=500px]]
+
 #### Paso 5: Meter los componentes y el PCBprint
 
+Colocamos los componentes en sus posiciones y usamos celo para fijarlos
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-13.jpg|width=500px]]
+
+Luego colocamos el PCB impreso en 3D y lo pegamos también con celo
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-14.jpg|width=500px]]
+
 #### Paso 6: Cerrar
+
+Por último cerramos el pack. ¡Ya tenemos nuestro kit listo!
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-15.jpg|width=500px]]
 
 ## Descargas
 
@@ -225,7 +241,7 @@ Hacemos el último pliegue
 | []() | Ejemplo de pruebas1 : Con el botón apretado se encienden los leds 0 a 3. Al soltarse se iluminan del 4 al 7 |
 | []() | Ejemplo de pruebas 2 |
 | []() | Kit Alhambra Button. Fichero SVG |
-| []() | Kit Alhambra Button. Fichero PDF |
+| [](https://github.com/PCBPrints/Alhambra-button/raw/master/kit/component-paper-packaging.pdf) | Kit Alhambra Button. Plantilla. Fichero PDF |
 
 ## Fotos
 
