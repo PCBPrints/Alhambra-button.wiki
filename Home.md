@@ -93,3 +93,18 @@ Para que sea más fácil de conectarlo a la resistencia, y evitar que se salga, 
 
 ### Paso 4: Insertar la resistencia de 2K
 
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-08.jpg|width=500px]]
+
+Insertamos **la resistencia** en el hueco indicado en la foto, en **paralelo** con el conector anterior
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-09.jpg|width=500px]]
+
+La introducimos hasta el **fondo**, de manera que su cuerpo quede **totalmente metido** en el hueco
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-10.jpg|width=500px]]
+
+**Doblamos las patas** como se indica en la foto. Cada pata de la resistencia se soldará en el paso siguiente a los pines del conector hacia donde apuntan
+
+## Paso 5: Soldar la resistencia al conector
+
+
