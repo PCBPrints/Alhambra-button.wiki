@@ -163,7 +163,7 @@ Repetimos para la otra pata de la resistencia. Usamos el otro trozo sobrante, lo
 
 ## El kit Alhambra-button
 
-TODO
+![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/alhambra-button-kit-01.png)
 
 ### Montaje del Kit
 
