@@ -111,4 +111,7 @@ La introducimos hasta el **fondo**, de manera que su cuerpo quede **totalmente m
 
 Empezamos soldado el pin superior de la resistencia. Usamos unos **alicates de punta plana y fina** para hacer que la pata de la resistencia quede lo más pegada a la base de la placa
 
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-12.jpg|width=500px]]
+
+Damos un **punto de soldadura** en la unión de la pata superior de la resistencia y el pin superior del conector
 
