@@ -169,7 +169,9 @@ Para hacer talleres con la Alhambra board, se puede presentar en un **estuche** 
 
 ### Montaje del Kit
 
-#### Paso 1: Imprimir la plantilla en una hoja
+#### Paso 1: Imprimir la plantilla en una hoja DIN-A4
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-01.jpg|width=500px]]
 
 #### Paso 2: Recortar y pegar sobre una cartulina
 
