@@ -169,21 +169,51 @@ Para hacer talleres con la Alhambra board, se puede presentar en un **estuche** 
 
 ### Montaje del Kit
 
-#### Paso 1: Imprimir la plantilla en una hoja DIN-A4
+#### Paso 1: Imprimir la plantilla en una hoja DIN-A4 y recortarla
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-01.jpg|width=500px]]
 
-#### Paso 2: Recortar y pegar sobre una cartulina
+Descargar la [plantilla del kit](https://github.com/PCBPrints/Alhambra-button/raw/master/kit/component-paper-packaging.pdf) e imprimirla bien en una hoja de papel **Din-A4** o en preferiblemente en **pegatina**
 
-#### Paso 3: Recortar la cartulina
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-02.jpg|width=500px]]
 
-#### Paso 4: Plegar por las líneas
+Recotarla usando unas tijeras
 
-#### Paso 5: Hacer ranura con un cutter
+#### Paso 2: Pegar sobre una cartulina y recortar
 
-#### Paso 6: Meter los componentes y el PCBprint
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-04.jpg|width=500px]]
 
-#### Paso 7: Cerrar
+Pegar la plantilla en una cartulina y recortarla
+
+#### Paso 3: Plegar por las líneas
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-06.jpg|width=500px]]
+
+Colocar una regla sobre la primera línea
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-07.jpg|width=500px]]
+
+Hacer un pliegue. Colocar la regla sobre la siguiente línea 
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-08.jpg|width=500px]]
+
+y hacer otro pliegue
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-09.jpg|width=500px]]
+
+Rotar la plantilla 180 grados y colocar la regla
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-10.jpg|width=500px]]
+
+Hacemos el último pliegue
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-kit-making-11.jpg|width=500px]]
+
+#### Paso 4: Hacer ranura con un cutter
+
+#### Paso 5: Meter los componentes y el PCBprint
+
+#### Paso 6: Cerrar
 
 ## Descargas
 
