@@ -235,13 +235,13 @@ Por último cerramos el pack. ¡Ya tenemos nuestro kit listo!
 
 | Fichero       | Descripción |
 | ------------- |-------------|
-| [) | PCB. Fichero fuente en **FreeCAD**  |
-| []() | PCB. Fichero para imprimir. **STL** |
-| []() |  PCB. Fichero en **STEP** |
-| []() | Ejemplo de pruebas1 : Con el botón apretado se encienden los leds 0 a 3. Al soltarse se iluminan del 4 al 7 |
-| []() | Ejemplo de pruebas 2 |
-| []() | Kit Alhambra Button. Fichero SVG |
-| [](https://github.com/PCBPrints/Alhambra-button/raw/master/kit/component-paper-packaging.pdf) | Kit Alhambra Button. Plantilla. Fichero PDF |
+| [Alhambra-button.fcstd](https://github.com/PCBPrints/Alhambra-button/raw/master/Printable-PCB/Alhambra-button.fcstd) | PCB. Fichero fuente en **FreeCAD**  |
+| [Alhambra-button.stl](https://github.com/PCBPrints/Alhambra-button/raw/master/Printable-PCB/Alhambra-button.stl) | PCB. Fichero para imprimir. **STL** |
+| [Alhambra-button.step](https://github.com/PCBPrints/Alhambra-button/raw/master/Printable-PCB/Alhambra-button.step) |  PCB. Fichero en **STEP** |
+| [test1.ice](https://github.com/PCBPrints/Alhambra-button/raw/master/test/test1.ice) | Ejemplo de pruebas1 : Con el botón apretado se encienden los leds 0 a 3. Al soltarse se iluminan del 4 al 7 |
+| [test2.ice](https://github.com/PCBPrints/Alhambra-button/raw/master/test/test2.ice) | Ejemplo de pruebas 2 |
+| [component-paper-packaging.svg](https://github.com/PCBPrints/Alhambra-button/raw/master/kit/component-paper-packaging.svg) | Kit Alhambra Button. Plantilla. Fichero SVG |
+| [component-paper-packaging.pdf](https://github.com/PCBPrints/Alhambra-button/raw/master/kit/component-paper-packaging.pdf) | Kit Alhambra Button. Plantilla. Fichero PDF |
 
 ## Fotos
 
