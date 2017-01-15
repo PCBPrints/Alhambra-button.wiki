@@ -135,7 +135,11 @@ Damos un **punto de soldadura** en la unión de la pata superior de la resistenc
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-17.jpg|width=500px]]
 
-Los 4 pines del pulsador deben asomar por la parte inferior
+Los **4 pines** del pulsador deben asomar por la **parte inferior**
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-18.jpg|width=500px]]
+
+**Damos 4 puntos de soldadura**, uno en cada para del pulsador para que no se caiga al dar la vuelta a la placa. Esto permitirá también que sea más fácil su conexión con la resistencia en el siguiente paso
 
 ## Paso 7: Soldar el pulsador
 
