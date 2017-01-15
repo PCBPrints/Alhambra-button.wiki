@@ -121,7 +121,19 @@ Damos un **punto de soldadura** en la unión de la pata superior de la resistenc
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-14.jpg|width=500px]]
 
-Cortamos el sobrante de las patas de las resistencias con unos **alicates de corte**
+**Cortamos** el sobrante de las patas de las resistencias con unos **alicates de corte**
 
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-15.jpg|width=500px]]
 
+**¡IMPORTANTE!** Guardaremos los cortes de las patas para usarlos en las conexiones con el pulsador
 
+## Paso 6: Colocar el pulsador
+
+TODO
+
+## Paso 7: Soldar el pulsador
+
+TODO
+
+## Paso 8: ¡Placa lista!
+TODO
