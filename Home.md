@@ -149,7 +149,12 @@ Tomamos uno de los **recortes sobrantes** de las patas de la resistencia, lo est
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-20.jpg|width=500px]]
 
-El otro extremo lo soldamos a la pata superior de la resistencia
+El otro extremo lo soldamos a la pata superior de la resistencia y cortamos el sobrante
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-21.jpg|width=500px]]
+
+Repetimos para la otra pata de la resistencia. Usamos el otro trozo sobrante, lo estañeamos, **lo soldamos** al pin inferior del conector y luego al de la resistencia. Cortamos el sobrante. **¡Ya tenemos todas las soldaduras hechas!**
+
 
 ## Paso 8: ¡Placa lista!
 TODO
