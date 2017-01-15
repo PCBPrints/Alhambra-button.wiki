@@ -247,7 +247,8 @@ Por último cerramos el pack. ¡Ya tenemos nuestro kit listo!
 
 | [Album de fotos en Google](https://goo.gl/photos/wBke4mkBRfTL5dat5)   |           |
 |------------|----------|
-| [[|width=300px]]     | [[|width=300px]] | 
+| [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-07.jpg|width=300px]]     | [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-08.jpg|width=300px]] | 
+| [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-09.jpg|width=300px]]     |  | 
 
 ## Autor
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
