@@ -169,7 +169,19 @@ Para hacer talleres con la Alhambra board, se puede presentar en un **estuche** 
 
 ### Montaje del Kit
 
-TODO
+#### Paso 1: Imprimir la plantilla en una hoja
+
+#### Paso 2: Recortar y pegar sobre una cartulina
+
+#### Paso 3: Recortar la cartulina
+
+#### Paso 4: Plegar por las líneas
+
+#### Paso 5: Hacer ranura con un cutter
+
+#### Paso 6: Meter los componentes y el PCBprint
+
+#### Paso 7: Cerrar
 
 ## Descargas
 
