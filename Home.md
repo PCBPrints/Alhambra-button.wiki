@@ -105,7 +105,7 @@ La introducimos hasta el **fondo**, de manera que su cuerpo quede **totalmente m
 
 **Doblamos las patas** como se indica en la foto. Cada pata de la resistencia se soldará en el paso siguiente a los pines del conector hacia donde apuntan
 
-## Paso 5: Soldar la resistencia al conector
+### Paso 5: Soldar la resistencia al conector
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-11.jpg|width=500px]]
 
@@ -127,7 +127,7 @@ Damos un **punto de soldadura** en la unión de la pata superior de la resistenc
 
 **¡IMPORTANTE!** Guardaremos los cortes de las patas para usarlos en las conexiones con el pulsador
 
-## Paso 6: Colocar el pulsador
+### Paso 6: Colocar el pulsador
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-16.jpg|width=500px]]
 
@@ -141,7 +141,7 @@ Los **4 pines** del pulsador deben asomar por la **parte inferior**
 
 **Damos 4 puntos de soldadura**, uno en cada para del pulsador para que no se caiga al dar la vuelta a la placa. Esto permitirá también que sea más fácil su conexión con la resistencia en el siguiente paso
 
-## Paso 7: Soldar el pulsador
+### Paso 7: Soldar el pulsador
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-19.jpg|width=500px]]
 
@@ -155,8 +155,20 @@ El otro extremo lo soldamos a la pata superior de la resistencia y cortamos el s
 
 Repetimos para la otra pata de la resistencia. Usamos el otro trozo sobrante, lo estañeamos, **lo soldamos** al pin inferior del conector y luego al de la resistencia. Cortamos el sobrante. **¡Ya tenemos todas las soldaduras hechas!**
 
-## Paso 8: ¡Placa lista!
+### Paso 8: ¡Placa lista!
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-22.jpg|width=500px]]
 
-¡Ya tenemos la placa Lista para probar! Conectarla a la Icezum Alhambra. Seguir [las instrucciones para probarla]()
+¡Ya tenemos la placa Lista para probar! Conectarla a la Icezum Alhambra. Seguir [las instrucciones para probarla](https://github.com/PCBPrints/Alhambra-button/wiki#probando-los-botones)
+
+## El kit Alhambra-button
+
+TODO
+
+### Montaje del Kit
+
+TODO
+
+## Descargas
+
+TODO
