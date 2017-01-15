@@ -118,3 +118,10 @@ Damos un **punto de soldadura** en la unión de la pata superior de la resistenc
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-13.jpg|width=500px]]
 
 **Repetimos** el proceso para **la otra pata de la resistencia**. Usamos los alicates para que la pata se quede pegada al fondo y damos un punto de soldadura
+
+[[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-14.jpg|width=500px]]
+
+Cortamos el sobrante de las patas de las resistencias con unos **alicates de corte**
+
+
+
