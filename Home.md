@@ -165,6 +165,8 @@ Repetimos para la otra pata de la resistencia. Usamos el otro trozo sobrante, lo
 
 ![](https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/alhambra-button-kit-01.png)
 
+Para hacer talleres con la Alhambra board, se puede presentar en un **estuche** hecho con **cartulina**, que se abre como una **caja de cerillas**. En su interior está el esquema del circuito y todos los **componentes necesarios para su montaje**
+
 ### Montaje del Kit
 
 TODO
