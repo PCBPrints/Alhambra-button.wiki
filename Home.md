@@ -65,6 +65,13 @@ Conseguir todos los materiales necesarios:
 * Un pulsador pequeño
 * Un conector acodado de 3 pines, de 2.54mm de paso
 
+**Parámetros** usados en las pruebas de impresión de la placa:
+* **Altura de capa**: 0.2mm
+* **Velocidad**: 40mm/s (Al ser una pieza pequeña, mejor que vaya lento)
+* **Laminador**: Cura 2.4.0
+* **Impresora**: Prusa i3
+* **Tiempo total de impresión**: 10 minutos
+
 ### Paso 2: Repasar los taladros con la chincheta
 
 [[https://github.com/PCBPrints/Alhambra-button/raw/master/wiki/Alhambra-button-mounting-02.jpg|width=500px]]
