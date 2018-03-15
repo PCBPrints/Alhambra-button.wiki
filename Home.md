@@ -27,7 +27,7 @@ Las señales **S**, **V**, **G** son las que se tienen acceso en los conectores 
 * **V**: VCC. Alimentación de 5V. Viene a través del switch de on/off de manera que lo usamos para "apagar" el periférico
 * **G**: GND. Masa
 
-## NOTA sobre los pulsadores en la placa Icezum Alhambra
+### NOTA sobre los pulsadores en la placa Icezum Alhambra
 
 - Cuando lo conectamos a los **pines de 3.3v** de la Icezum Alhambra (GPx), los valores típicos de la resistencia que usaremos serán entre **1K** y **100K** 
 - Para la conexión a los **pines de 5v**, usamos el mismo esquema que para los de 3.3v pero la resistencia de pull-down tiene que estar entre **470ohm** y **2K**. El valor recomendado es de **1K**
