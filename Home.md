@@ -281,7 +281,7 @@ Licensed under a  [Creative Commons Attribution-ShareAlike 4.0 International Lic
 
 ## Créditos
 * Esta placa está basada en la Realizada por **Juan Carlos López**, y [publicada en la lista de CloneWars](https://groups.google.com/d/msg/asrob-uc3m-impresoras-3d/fdBApBcWGpc/wlHWMSMfBwAJ). ¡Muchas gracias!
-* [Migueabellan](https://github.com/migueabellan) por sus comentarios de mejora de la documentación en   [esta issue](https://github.com/PCBPrints/Alhambra-button/issues/1)
+* [Migueabellan](https://github.com/migueabellan) por sus comentarios de mejora de la documentación en   [esta issue](https://github.com/PCBPrints/Alhambra-button/issues/1). ¡Muchas gracias!
 
 ## Noticias
 * **15/Enero/2016**: Documentada la Alhambra-button en la wiki
